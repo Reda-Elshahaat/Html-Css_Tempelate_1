@@ -753,6 +753,7 @@ overflow: hidden;
 }
 .footer-item ul li a:hover {
     opacity: .5;
+    line-height: 45px;
 }
 .footer-item .copyright {
     color: var(--gray-color);
@@ -761,4 +762,5 @@ overflow: hidden;
 .footer-item .copyright a {
     color: var(--main-color);
     text-decoration: none;
+
 }
